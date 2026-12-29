@@ -1,5 +1,14 @@
 [
  {
+  "cuando": "2026-12-29T12:04:43.643Z",
+  "productos": 61707,
+  "nuevas": 0,
+  "reusadas": 61707,
+  "retiradas": 2872,
+  "borradas": 2371,
+  "paso": "Unir"
+ },
+ {
   "cuando": "2026-12-28T20:04:38.699Z",
   "productos": 61707,
   "nuevas": 0,
@@ -528,15 +537,6 @@
   "reusadas": 64516,
   "retiradas": 15379,
   "borradas": 310,
-  "paso": "Unir"
- },
- {
-  "cuando": "2026-11-29T20:05:45.825Z",
-  "productos": 72498,
-  "nuevas": 1380,
-  "reusadas": 71118,
-  "retiradas": 7397,
-  "borradas": 0,
   "paso": "Unir"
  }
 ]
